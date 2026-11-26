@@ -22,7 +22,7 @@ gcc -O3 loremipsum.c -o loremipsum
 ## Usage
 
 ```bash
-./loremipsum [[start] [options]]
+./loremipsum [start [options]]
 ```
 
 ### Options
