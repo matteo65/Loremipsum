@@ -7,7 +7,7 @@
  *
  * Compile: gcc -O3 loremipsum.c -o loremipsum
  *
- * Sintax: loremipsum [[start] [options]]
+ * Sintax: loremipsum [start [options]]
  *    Options:
  *        -newline            Write a newline after every sentence (default no newline)
  *        -seed <number>      Initialize the random generator to the seed (default seed=random)
@@ -169,7 +169,7 @@ void usage(void)
 	printf("Writes random Lorem Ipsum style ASCII text to stdout\n");
 	printf("The text contains only uppercase and lowercase alphabetic characters, the period, the comma, and the exclamation mark\n");
 	printf("Uses %zu randomly chosen predefined sentences\n", (sizeof(sentences) / sizeof(char*)));
-	printf("Sintax: loremipsum [[start] [options]]\n\n");
+	printf("Sintax: loremipsum [start [options]]\n\n");
 	printf("Options:\n");
 	printf("-newline            Write a newline after every sentence (default no newline)\n");
 	printf("-seed <number>      Initialize the random generator to the seed (default seed = random)\n");
